@@ -4,6 +4,7 @@ Community stylus modules exposed for `stylus.use()` and/or `stylus.import()`:
 - [shorthand-edge-omissions-stylus](https://github.com/jasonkuhrt/shorthand-edge-omissions-stylus) by [jasonkuhrt](https://github.com/jasonkuhrt)
 - [stylus-type-utils](https://github.com/blakeembrey/stylus-type-utils) by [blakeembrey](https://github.com/blakeembrey)
 - [rupture](https://github.com/jenius/rupture) by [jenius](https://github.com/jenius)
+- [axis](https://github.com/jenius/axis) by [jenius](https://github.com/jenius)
 - [autoprefixer-stylus](https://github.com/jenius/autoprefixer-stylus) by [jenius](https://github.com/jenius)
 
 Other Npm packages related to stylus development 
