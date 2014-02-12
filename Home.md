@@ -7,6 +7,7 @@ Community stylus modules exposed for `stylus.use()` and/or `stylus.import()`:
 - [axis](https://github.com/jenius/axis) by [jenius](https://github.com/jenius)
 - [autoprefixer-stylus](https://github.com/jenius/autoprefixer-stylus) by [jenius](https://github.com/jenius)
 - [stylus-font-face](https://github.com/code42day/stylus-font-face) by [code42day](https://github.com/code42day)
+- [if-ie.styl](https://github.com/kizu/if-ie.styl) by [kizu](https://github.com/kizu)
 
 Other Npm packages related to stylus development 
 - [stylus-test-runner](https://github.com/jasonkuhrt/stylus-test-runner) by [jasonkuhrt](https://github.com/jasonkuhrt)
