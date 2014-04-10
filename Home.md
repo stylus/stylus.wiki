@@ -12,3 +12,4 @@ Community stylus modules exposed for `stylus.use()` and/or `stylus.import()`:
 Other Npm packages related to stylus development 
 - [stylus-test-runner](https://github.com/jasonkuhrt/stylus-test-runner) by [jasonkuhrt](https://github.com/jasonkuhrt)
 - [less2stylus](https://github.com/andreypopp/less2stylus) by [andreypopp](https://github.com/andreypopp)
+- [sass2stylus](https://github.com/mojotech/sass2stylus) by [mojotech](http://mojotech.com/)
