@@ -9,6 +9,7 @@ Community stylus modules exposed for `stylus.use()` and/or `stylus.import()`:
 - [stylus-font-face](https://github.com/code42day/stylus-font-face) by [code42day](https://github.com/code42day)
 - [if-ie.styl](https://github.com/kizu/if-ie.styl) by [kizu](https://github.com/kizu)
 - [jeet](https://github.com/mojotech/jeet) by [mojotech](https://github.com/mojotech)
+- [ride-css](https://github.com/ride-css/ride-css) by [ride-css](https://github.com/ride-css)
 
 Other Npm packages related to stylus development 
 - [stylus-test-runner](https://github.com/jasonkuhrt/stylus-test-runner) by [jasonkuhrt](https://github.com/jasonkuhrt)
