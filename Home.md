@@ -10,7 +10,7 @@ Community stylus modules exposed for `stylus.use()` and/or `stylus.import()`:
 - [if-ie.styl](https://github.com/kizu/if-ie.styl) by [kizu](https://github.com/kizu)
 - [jeet](https://github.com/mojotech/jeet) by [mojotech](https://github.com/mojotech)
 - [ride-css](https://github.com/ride-css/ride-css) by [ride-css](https://github.com/ride-css)
-- [Flexible Grid System Stylus Plus](http://codepen.io/dnomak/pen/EaZPYw?editors=110) by [dnomak](https://github.com/dnomak)
+- [flexiblegs-stylus-plus](http://codepen.io/dnomak/pen/EaZPYw?editors=110) by [dnomak](https://github.com/dnomak)
 - [modernizr-stylus](https://github.com/declandewet/modernizr-stylus) by [declandewet](https://github.com/declandewet)
 
 Other Npm packages related to stylus development 
