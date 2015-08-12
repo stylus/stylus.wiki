@@ -1,5 +1,5 @@
 Community stylus modules exposed for `stylus.use()` and/or `stylus.import()`:
-- [Flexible Grid System Stylus Plus](http://127.0.0.1:4000/learn/wrap/?framework=stylus-plus) by [dnomak](https://github.com/dnomak)
+- [Flexible Grid System Stylus Plus](http://flexible.gs/learn/wrap/?framework=stylus-plus) by [dnomak](https://github.com/dnomak)
 - [clockhand-stylus](https://github.com/jasonkuhrt/clockhand-stylus) by [jasonkuhrt](https://github.com/jasonkuhrt)
 - [shorthand-position-stylus](https://github.com/jasonkuhrt/shorthand-position-stylus) by [jasonkuhrt](https://github.com/jasonkuhrt)
 - [shorthand-edge-omissions-stylus](https://github.com/jasonkuhrt/shorthand-edge-omissions-stylus) by [jasonkuhrt](https://github.com/jasonkuhrt)
