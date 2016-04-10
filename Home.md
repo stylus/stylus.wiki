@@ -12,6 +12,7 @@ Community stylus modules exposed for `stylus.use()` and/or `stylus.import()`:
 - [jeet](https://github.com/mojotech/jeet) by [mojotech](https://github.com/mojotech)
 - [ride-css](https://github.com/ride-css/ride-css) by [ride-css](https://github.com/ride-css)
 - [modernizr-stylus](https://github.com/declandewet/modernizr-stylus) by [declandewet](https://github.com/declandewet)
+- [px2rem](https://github.com/jaywcjlove/stylus-px2rem) by [jaywcjlove](https://github.com/jaywcjlove)
 
 Other Npm packages related to stylus development 
 - [less2stylus](https://github.com/andreypopp/less2stylus) by [andreypopp](https://github.com/andreypopp)
