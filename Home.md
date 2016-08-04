@@ -15,6 +15,7 @@ Community stylus modules exposed for `stylus.use()` and/or `stylus.import()`:
 - [modernizr-stylus](https://github.com/declandewet/modernizr-stylus) by [declandewet](https://github.com/declandewet)
 - [px2rem](https://github.com/jaywcjlove/stylus-px2rem) by [jaywcjlove](https://github.com/jaywcjlove)
 - [tooltips](http://xurui3762791.github.io/tooltips/) by [xurui3762791](https://github.com/xurui3762791)
+- [modularscale-styl](https://github.com/solovets/modularscale-styl) by [solovets](https://github.com/solovets)
 
 Other Npm packages related to stylus development 
 - [less2stylus](https://github.com/andreypopp/less2stylus) by [andreypopp](https://github.com/andreypopp)
