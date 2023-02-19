@@ -17,6 +17,11 @@ Community stylus modules exposed for `stylus.use()` and/or `stylus.import()`:
 - [tooltips](http://xurui3762791.github.io/tooltips/) by [xurui3762791](https://github.com/xurui3762791)
 - [modularscale-styl](https://github.com/solovets/modularscale-styl) by [solovets](https://github.com/solovets)
 - [stylus-px-to-relative-unit](https://github.com/pandaGao/stylus-px-to-relative-unit) by [pandaGao](https://github.com/pandaGao)
+- [mantis-grid](https://github.com/acauamontiel/mantis-grid) by [acauamontiel](https://github.com/acauamontiel)
+- [mantis-querist](https://github.com/acauamontiel/mantis-querist) by [acauamontiel](https://github.com/acauamontiel)
+- [mantis-layers](https://github.com/acauamontiel/mantis-layers) by [acauamontiel](https://github.com/acauamontiel)
+- [mantis-toolkit](https://github.com/acauamontiel/mantis-toolkit) by [acauamontiel](https://github.com/acauamontiel)
+- [mantis-equalizr](https://github.com/acauamontiel/mantis-equalizr) by [acauamontiel](https://github.com/acauamontiel)
 
 Other Npm packages related to stylus development 
 - [less2stylus](https://github.com/andreypopp/less2stylus) by [andreypopp](https://github.com/andreypopp)
